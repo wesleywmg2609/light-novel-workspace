@@ -1,0 +1,9 @@
+# Light Novel Workspace
+
+Read config.json and identify the active novel before working with its library. Run `python -m scripts.cli status --novel <id>` and inspect reading progress. Use `search` and `read` from the same CLI for novel-specific answers. Request explicit consent before using `--allow-spoilers` for an individual question. Avoid reading raw sources, complete canonical chapter files, old conversations, or knowledge documents for analysis when their contents have not been bounded by reading progress.
+
+Respond in the language selected by `language.preferred` in `config.json`. Accept `eng` or `en` for English, `zh-CN` for Simplified Chinese, and `zh-TW` for Traditional Chinese. Use `language.fallback` when needed and preserve original novel wording. Quote briefly. Build factual claims from original evidence, preserve citation IDs, and distinguish confirmed facts, supported interpretation, and uncertainty. Use `analysis-guide --workflow <workflow>` for shared prompts and headings. If retrieval finds too little evidence, report the gap. Save only when asked or during an explicitly authorised workflow, using `save-knowledge` to validate references.
+
+Import user-supplied files through the CLI and keep originals unchanged. Process the relevant novel only. Keep EPUB and combined TXT exports optional. Use network downloads only with user authorisation, verified source permission, and the provider's built-in throttling. Stop on access or copyright restrictions. Keep credentials out of prompts, command output, and Git. Keep private novels, indexes, reading progress, knowledge, and histories out of Git.
+
+When asked for a commit message, run `git log --oneline -8` and match the repository’s recent subjects. Use a short, plain-English subject that starts with a capitalized action verb, such as `Add`, `Fix`, or `Improve`.

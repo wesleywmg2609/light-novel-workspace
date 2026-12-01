@@ -1,0 +1,24 @@
+# Novel library
+/novels/*
+!/novels/.gitkeep
+!/novels/.example/
+/novels/.example/**
+!/novels/.example/**/
+!/novels/.example/**/.gitkeep
+logs/*
+!logs/.gitkeep
+.env
+.env.*
+!.env.example
+COOKIE
+*.db
+*.db-wal
+*.db-shm
+*.epub
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/

@@ -1,0 +1,1 @@
+Collect appearances using established names, aliases and forms of address. Ground personality, background, significant events and development in original passages. Mark unknown attributes and tentative interpretations.

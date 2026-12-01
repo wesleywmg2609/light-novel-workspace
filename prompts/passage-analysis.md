@@ -1,0 +1,1 @@
+Find the excerpt and inspect surrounding permitted paragraphs. Explain the narrator, dialogue speakers, vocabulary, literary expressions, intentions, emotional implications and references to earlier events. Cite the passage and distinguish inference from established context.

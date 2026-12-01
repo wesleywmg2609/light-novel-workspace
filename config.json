@@ -1,0 +1,79 @@
+{
+  "language": {
+    "preferred": "zh-TW",
+    "fallback": "en",
+    "preserveOriginalText": true
+  },
+  "processing": {
+    "encoding": "utf-8",
+    "generateChapterTxt": true,
+    "generateVolumeTxt": false,
+    "generateEpub": false,
+    "generateSearchIndex": true,
+    "includeIllustrations": false,
+    "preserveParagraphs": true,
+    "preserveOriginalFiles": true,
+    "skipUnchangedFiles": true,
+    "chapterHeadingPattern": "(?i)^(?:第[〇零一二三四五六七八九十百千0-9０-９]+[章話话節节](?:\\s*[^。！？!?]{0,60})|chapter\\s+[0-9]+(?:\\s*[^.!?]{0,60})|序章|序幕|終章|终章|尾聲|尾声|後記|后记|プロローグ|エピローグ|あとがき|prologue|epilogue|afterword)$"
+  },
+  "download": {
+    "enabled": false,
+    "concurrency": 1,
+    "minDelaySeconds": 2,
+    "maxDelaySeconds": 4,
+    "requestTimeoutSeconds": 30,
+    "maxRetries": 3,
+    "initialBackoffSeconds": 15,
+    "maxBackoffSeconds": 180,
+    "adaptiveDelayMultiplier": 1.5,
+    "maxDelayScale": 4,
+    "respectRetryAfter": true,
+    "maxRequestsPerRun": 100,
+    "maxRunMinutes": 30,
+    "cacheEnabled": true,
+    "resumeEnabled": true,
+    "stopOnForbidden": true,
+    "stopOnChallenge": true,
+    "stopOnCopyrightNotice": true
+  },
+  "search": {
+    "engine": "sqlite-fts5",
+    "tokenizer": "trigram",
+    "shortQueryFallback": true,
+    "contextParagraphs": 3,
+    "maxResults": 20,
+    "semanticSearch": false
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "gemini",
+    "model": null,
+    "temperature": 0.2,
+    "maxContextTokens": 16000,
+    "maxOutputTokens": 4096,
+    "maxRequestsPerMinute": 5,
+    "maxRequestsPerSession": 50,
+    "maxRetries": 3,
+    "requestTimeoutSeconds": 120,
+    "trackTokenUsage": true,
+    "allowCloudContent": false
+  },
+  "agent": {
+    "enabled": true,
+    "functionCalling": true,
+    "maxToolCallsPerTurn": 15,
+    "maxAgentIterations": 10,
+    "conversationHistory": true,
+    "maxHistoryMessages": 20,
+    "requireConfirmationForWrites": true,
+    "requireConfirmationForDownloads": true,
+    "allowShellExecution": false
+  },
+  "analysis": {
+    "spoilerProtection": true,
+    "requireSourceReferences": true,
+    "allowSpeculation": true,
+    "labelSpeculation": true,
+    "autoSaveAnalysis": false
+  }
+}
